@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-11 20:54 KST",
+  "checked_at": "2026-12-12 21:08 KST",
   "targets": {
     "bok_base_rate": {
       "rates": [
         3.25
       ],
-      "checked_at": "2026-12-11 20:54 KST"
+      "checked_at": "2026-12-12 21:08 KST"
     },
     "ksfc_rate": {
       "rates": [
@@ -51,7 +51,7 @@
         3.75,
         3.8
       ],
-      "checked_at": "2026-12-11 20:54 KST"
+      "checked_at": "2026-12-12 21:08 KST"
     },
     "kis_bill": {
       "rates": [
@@ -75,7 +75,7 @@
         4.2,
         4.65
       ],
-      "checked_at": "2026-12-11 20:54 KST"
+      "checked_at": "2026-12-12 21:08 KST"
     },
     "kb_cma": {
       "rates": [
@@ -91,7 +91,7 @@
         3.25,
         3.3
       ],
-      "checked_at": "2026-12-11 20:54 KST"
+      "checked_at": "2026-12-12 21:08 KST"
     },
     "hana": {
       "rates": [
@@ -99,7 +99,7 @@
         3.05,
         3.12
       ],
-      "checked_at": "2026-12-11 20:54 KST"
+      "checked_at": "2026-12-12 21:08 KST"
     },
     "shinhan": {
       "rates": [
@@ -108,7 +108,7 @@
         3.05,
         3.12
       ],
-      "checked_at": "2026-12-11 20:54 KST"
+      "checked_at": "2026-12-12 21:08 KST"
     },
     "sk": {
       "rates": [
@@ -117,7 +117,7 @@
         3.05,
         3.15
       ],
-      "checked_at": "2026-12-11 20:54 KST"
+      "checked_at": "2026-12-12 21:08 KST"
     },
     "db": {
       "rates": [
@@ -143,7 +143,7 @@
         3,
         4.8
       ],
-      "checked_at": "2026-12-11 20:54 KST"
+      "checked_at": "2026-12-12 21:08 KST"
     },
     "wooriib_woncma": {
       "rates": [
@@ -151,7 +151,7 @@
         3,
         3.75
       ],
-      "checked_at": "2026-12-11 20:54 KST"
+      "checked_at": "2026-12-12 21:08 KST"
     },
     "wooriib_cmanote": {
       "rates": [
@@ -162,7 +162,7 @@
         3.6,
         3.7
       ],
-      "checked_at": "2026-12-11 20:54 KST"
+      "checked_at": "2026-12-12 21:08 KST"
     }
   }
 }

@@ -2,8 +2,7 @@
 
 | 대상 | 새로 생긴 값 | 사라진 값 |
 |---|---|---|
-| [신한투자증권 CMA 실시간](https://www.shinhansec.com/siw/wealth-management/cma/info/data.do) | 4.2, 7.9 | 2.7, 2.85, 3.05, 3.12 |
-| [SK증권 CMA 금리 API](https://www.sks.co.kr/main/product/rp/MAGIC_CMA_DATA_Q.cmd) | – | 3.42 |
+| [신한투자증권 CMA 실시간](https://www.shinhansec.com/siw/wealth-management/cma/info/data.do) | 2.7, 2.85, 3.05, 3.12 | 4.2, 7.9 |
 
 > 숫자 지문 비교라 **오탐이 있을 수 있습니다.** 링크를 열어 실제 금리와 기준일을 직접 확인하세요.
 > 페이지 표시값이 최신이 아닌 경우가 있으니, 공지·고시로 교차 확인하세요. (상세는 로컬 갱신가이드 3장)
@@ -11,9 +10,7 @@
 ## 수집 실패
 
 - 한국증권금융 수시입출식 고시금리 — 금리 수치 0개 (빈 응답·점검 화면·형식 변경 의심)
-- 한국투자증권 발행어음 변경이력 — HTTP 403
-- KB증권 CMA 금리 JSON — fetch failed
-- DB증권 CMA 금리 API — 금리 수치 0개 (빈 응답·점검 화면·형식 변경 의심)
+- DB증권 CMA 금리 API — fetch failed
 - 대신증권 CMA — 금리 수치 0개 (빈 응답·점검 화면·형식 변경 의심)
 - IBK투자증권 CMA 금리 — 금리 수치 0개 (빈 응답·점검 화면·형식 변경 의심)
 
